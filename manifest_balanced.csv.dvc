@@ -1,0 +1,5 @@
+outs:
+- md5: 7f8276e889da991e46abfad6dbe60b0e
+  size: 22271
+  hash: md5
+  path: manifest_balanced.csv

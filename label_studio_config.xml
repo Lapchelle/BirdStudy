@@ -1,0 +1,21 @@
+<View>
+  <Audio name="audio" value="$audio" />
+  <Choices name="label_l1" toName="audio" choice="single" showInLine="true">
+    <Choice value="bird" />
+    <Choice value="no_bird" />
+    <Choice value="unsure" />
+  </Choices>
+  <Choices
+    name="fragment_type"
+    toName="audio"
+    choice="single"
+    showInLine="true"
+    visibleWhen="choice-selected"
+    whenTagName="label_l1"
+    whenChoiceValue="bird"
+  >
+    <Choice value="dense" />
+    <Choice value="sparse" />
+    <Choice value="truncated" />
+  </Choices>
+</View>

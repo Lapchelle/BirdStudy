@@ -1,0 +1,323 @@
+{
+  "best_epoch": 23,
+  "validation": {
+    "loss": 0.12231121212244034,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "examples": 8
+  },
+  "test": null,
+  "history": [
+    {
+      "epoch": 1,
+      "validation": {
+        "loss": 0.5891807675361633,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 2,
+      "validation": {
+        "loss": 0.42632633447647095,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 3,
+      "validation": {
+        "loss": 0.38244447112083435,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 4,
+      "validation": {
+        "loss": 0.3207426071166992,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 5,
+      "validation": {
+        "loss": 0.2737285792827606,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 6,
+      "validation": {
+        "loss": 0.2460782378911972,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 7,
+      "validation": {
+        "loss": 0.22659774124622345,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 8,
+      "validation": {
+        "loss": 0.21405117213726044,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 9,
+      "validation": {
+        "loss": 0.2055746614933014,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 10,
+      "validation": {
+        "loss": 0.19965983927249908,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 11,
+      "validation": {
+        "loss": 0.204913929104805,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 12,
+      "validation": {
+        "loss": 0.20510204136371613,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 13,
+      "validation": {
+        "loss": 0.18856240808963776,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 14,
+      "validation": {
+        "loss": 0.1878717690706253,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 15,
+      "validation": {
+        "loss": 0.228892520070076,
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 16,
+      "validation": {
+        "loss": 0.2788727581501007,
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 17,
+      "validation": {
+        "loss": 0.2379682958126068,
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 18,
+      "validation": {
+        "loss": 0.18697042763233185,
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 19,
+      "validation": {
+        "loss": 0.1678626835346222,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 20,
+      "validation": {
+        "loss": 0.1561352014541626,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 21,
+      "validation": {
+        "loss": 0.14432014524936676,
+        "accuracy": 0.875,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 22,
+      "validation": {
+        "loss": 0.1262475699186325,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 23,
+      "validation": {
+        "loss": 0.12231121212244034,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 24,
+      "validation": {
+        "loss": 0.14218929409980774,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 25,
+      "validation": {
+        "loss": 0.15238846838474274,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 26,
+      "validation": {
+        "loss": 0.1588962823152542,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 27,
+      "validation": {
+        "loss": 0.16455519199371338,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    },
+    {
+      "epoch": 28,
+      "validation": {
+        "loss": 0.1736690253019333,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "examples": 8
+      }
+    }
+  ],
+  "device": "cpu"
+}

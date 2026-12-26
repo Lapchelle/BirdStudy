@@ -1,0 +1,13 @@
+{
+  "center": true,
+  "fmax": 11025.0,
+  "fmin": 20.0,
+  "hop_length": 256,
+  "log_scale": "10*log10",
+  "n_fft": 1024,
+  "n_mels": 128,
+  "power": 2.0,
+  "sample_rate": 22050,
+  "step_sec": 2.0,
+  "window_sec": 2.5
+}
