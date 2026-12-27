@@ -42,6 +42,7 @@ def _parse_value(value):
 
 
 def extract_choice(row, choice_name):
+    """Extract a choice from flattened columns or Label Studio result JSON."""
     direct_columns = [
         value
         for column, value in row.items()
@@ -88,6 +89,8 @@ def _read_export(path):
 
     annotations = {}
     for row in rows:
+        if not row or not any((value or "").strip() for value in row.values()):
+            continue
         fragment_id = (row.get("data.fragment_id") or row.get("fragment_id") or "").strip()
         if not fragment_id:
             raise ValueError("Label Studio export row is missing data.fragment_id")
@@ -131,14 +134,15 @@ def sync_annotations(manifest_path, export_path, output_path=None):
     destination = output_path or manifest_path
     write_manifest(destination, rows, columns)
     print(f"Updated annotations for {updated} fragments in {destination}")
+    return updated
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--manifest", required=True, help="Canonical manifest CSV")
-    parser.add_argument("--export", required=True, help="Label Studio CSV export")
+    parser.add_argument("--manifest", default="manifest_fragments.csv", help="Canonical manifest CSV")
+    parser.add_argument("--export", default="data_labeled.csv", help="Label Studio CSV export")
     parser.add_argument("--output", help="Output CSV (default: update manifest in place)")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     sync_annotations(args.manifest, args.export, args.output)
 
 
